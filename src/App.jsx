@@ -19,7 +19,8 @@ function App() {
       <div className='h-screen w-full flex '>
 
         {(pathname != '/' || search.length > 0) && (
-          <Link to="/" className='text-zinc-300 absolute left-[17%] top-[3%]'>Home</Link>
+          <Link to="/" className
+          ='text-zinc-300 absolute left-[17%] top-[3%]'>Home</Link>
         )}
         <Routes>
           <Route path="/" element={<Home />} />
